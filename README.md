@@ -152,6 +152,8 @@ Learning material and paper collections (still not advice).
 - [Quantopian Lectures (archived)](https://github.com/quantopian/research_public) ![GitHub stars](https://img.shields.io/github/stars/quantopian/research_public?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/quantopian/research_public?style=flat) - Classic lecture notebooks on factors and pipelines.
 - [Awesome LLM Quantitative Trading Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ![GitHub stars](https://img.shields.io/github/stars/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers?style=flat) - Papers on LLM-based quantitative trading.
 - [SSRN](https://papers.ssrn.com/) - Working papers across finance and economics.
+- [TacTic500](https://tactic500.com) - Free daily S&P 500 stock-picking game: pick 5-10 stocks, call Buy or Sell before the opening bell, graded open to close.
+
 
 ---
 
