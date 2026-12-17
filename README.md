@@ -38,6 +38,7 @@ Historical and streaming market data for research and apps.
 - [Nasdaq Data Link (Quandl)](https://data.nasdaq.com/) - Economic and alternative datasets marketplace.
 - [AKShare](https://akshare.akfamily.xyz/) ![GitHub stars](https://img.shields.io/github/stars/akfamily/akshare?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/akfamily/akshare?style=flat) - Python financial-data interfaces with strong China-market coverage. ([GitHub](https://github.com/akfamily/akshare))
 - [ccxt](https://github.com/ccxt/ccxt) ![GitHub stars](https://img.shields.io/github/stars/ccxt/ccxt?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ccxt/ccxt?style=flat) - Unified trading / market-data API across 100+ crypto exchanges and prediction markets (JS / TS, Python, C#, PHP, Go, Java, Rust).
+- [CryptoRill](https://cryptorill.com) - Crypto market data API with REST and WebSocket price/history endpoints, plus framework-agnostic UI components. Free tier without an API key for individuals, non-profits, and companies under $1M annual revenue.
 
 ---
 
