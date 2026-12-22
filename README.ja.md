@@ -50,6 +50,7 @@
 - [Lightweight Charts（英語）](https://www.tradingview.com/lightweight-charts/) ![GitHub stars](https://img.shields.io/github/stars/tradingview/lightweight-charts?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tradingview/lightweight-charts?style=flat) - TradingView のオープンソース HTML5 金融チャート。（[GitHub](https://github.com/tradingview/lightweight-charts)）
 - [Fincept Terminal（英語）](https://github.com/Fincept-Corporation/FinceptTerminal) ![GitHub stars](https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat) - 市場分析・投資リサーチ・経済データ向けのオープンソースのファイナンスターミナル（C++／Qt）。
 - [mplfinance（英語）](https://github.com/matplotlib/mplfinance) ![GitHub stars](https://img.shields.io/github/stars/matplotlib/mplfinance?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2023%2F08%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/matplotlib/mplfinance?style=flat) - pandas 向け Matplotlib ローソク足／OHLC 描画（2024年8月以降コミットなし）。
+- [TraderSight（英語）](https://www.tradersight.com/) - 米国株式とETFの日次終値ベースのスクリーナー。スイングトレードの候補と日足チャートを確認できる。
 
 ---
 
