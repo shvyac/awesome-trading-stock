@@ -53,6 +53,7 @@ Visualization and interactive analysis.
 - [Pine Script v6 reference](https://www.tradingview.com/pine-script-reference/v6/) - Official Pine language reference.
 - [Lightweight Charts](https://www.tradingview.com/lightweight-charts/) ![](https://shvyac.github.io/b/tradingview/lightweight-charts.svg) - TradingView’s open-source HTML5 financial charts. ([GitHub](https://github.com/tradingview/lightweight-charts))
 - [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) ![](https://shvyac.github.io/b/Fincept-Corporation/FinceptTerminal.svg) - Open-source finance terminal (C++ / Qt) for market analytics, investment research, and economic data.
+- [Pairlens](https://pairlens.finance/) - Free, source-available terminal with configurable charts, Python indicators and paper trading. ([GitHub](https://github.com/Pairlens/trading-terminal))
 - [mplfinance](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - Matplotlib candlestick and OHLC plotting for pandas (no commits since Aug 2024).
 - [TraderSight](https://www.tradersight.com/) - End-of-day US stock and ETF screener for reviewing ranked swing-trading setups and daily charts.
 
