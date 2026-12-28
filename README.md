@@ -40,6 +40,7 @@ Historical and streaming market data for research and apps.
 - [AKShare](https://akshare.akfamily.xyz/) ![](https://shvyac.github.io/b/akfamily/akshare.svg) - Python financial-data interfaces with strong China-market coverage. ([GitHub](https://github.com/akfamily/akshare))
 - [ccxt](https://github.com/ccxt/ccxt) ![](https://shvyac.github.io/b/ccxt/ccxt.svg) - Unified trading / market-data API across 100+ crypto exchanges and prediction markets (JS / TS, Python, C#, PHP, Go, Java, Rust).
 - [CryptoRill](https://cryptorill.com) - Crypto market data API with REST and WebSocket price/history endpoints, plus framework-agnostic UI components. Free tier without an API key for individuals, non-profits, and companies under $1M annual revenue.
+- [Feel.cash](https://feel.cash/tokenized-stock-prices) - Compare indicative buy and sell prices for tokenized stocks by issuer and order size. Prices exclude fees.
 
 - [AI K-Stock Data](https://aikstockdata.com/) - Free remote MCP server for Korean equities (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings); no API key. ([GitHub](https://github.com/na77tech-creator/aikstockdata))
 
