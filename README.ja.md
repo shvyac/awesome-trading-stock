@@ -52,6 +52,7 @@
 - [Pine Script v6 リファレンス（英語）](https://www.tradingview.com/pine-script-reference/v6/) - 公式 Pine 言語リファレンス。
 - [Lightweight Charts（英語）](https://www.tradingview.com/lightweight-charts/) ![](https://shvyac.github.io/b/tradingview/lightweight-charts.svg) - TradingView のオープンソース HTML5 金融チャート。（[GitHub](https://github.com/tradingview/lightweight-charts)）
 - [Fincept Terminal（英語）](https://github.com/Fincept-Corporation/FinceptTerminal) ![](https://shvyac.github.io/b/Fincept-Corporation/FinceptTerminal.svg) - 市場分析・投資リサーチ・経済データ向けのオープンソースのファイナンスターミナル（C++／Qt）。
+- [Pairlens（英語）](https://pairlens.finance/) ![](https://shvyac.github.io/b/Pairlens/trading-terminal.svg) - カスタマイズ可能なチャート、Python インジケーター、模擬取引を備えた、無料のソースアベイラブル（source-available）ターミナル。（[GitHub](https://github.com/Pairlens/trading-terminal)）
 - [mplfinance（英語）](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - pandas 向け Matplotlib ローソク足／OHLC 描画（2024年8月以降コミットなし）。
 - [TraderSight（英語）](https://www.tradersight.com/) - 米国株式とETFの日次終値ベースのスクリーナー。スイングトレードの候補と日足チャートを確認できる。
 
