@@ -42,6 +42,7 @@ Historical and streaming market data for research and apps.
 - [ccxt](https://github.com/ccxt/ccxt) ![](https://shvyac.github.io/b/ccxt/ccxt.svg) - Unified trading / market-data API across 100+ crypto exchanges and prediction markets (JS / TS, Python, C#, PHP, Go, Java, Rust).
 - [SiftingIO](https://sifting.io/docs) - Real-time REST/WebSocket data and historical REST data for US stocks and ETFs, forex, commodities, and crypto; account/API key required, with a capped free plan for evaluation and internal non-commercial use.
 - [CryptoRill](https://cryptorill.com) - Crypto market data API with REST and WebSocket price/history endpoints, plus framework-agnostic UI components. Free tier without an API key for individuals, non-profits, and companies under $1M annual revenue.
+- [DataPorium](https://dataporium.tech/api-docs) - REST API and remote MCP server for US stock prices, company financials, SEC filings, insider trades and short interest, plus US economic and housing data. API key required, paid plan only.
 
 - [AI K-Stock Data](https://aikstockdata.com/) - Free remote MCP server for Korean equities (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings); no API key. ([GitHub](https://github.com/na77tech-creator/aikstockdata))
 

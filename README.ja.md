@@ -42,6 +42,7 @@
 - [ccxt（英語）](https://github.com/ccxt/ccxt) ![](https://shvyac.github.io/b/ccxt/ccxt.svg) - 100以上の暗号資産取引所と予測市場を横断する統一取引／マーケットデータ API（JS／TS、Python、C#、PHP、Go、Java、Rust）。
 - [SiftingIO（英語）](https://sifting.io/docs) - 米国株式・ETF、FX、コモディティ、暗号資産のリアルタイム REST／WebSocket データと REST 経由のヒストリカルデータ。アカウントと API キーが必要で、評価・社内の非商用利用向けに上限付き無料プランがあります。
 - [CryptoRill（英語）](https://cryptorill.com) - 暗号資産のマーケットデータ API（REST／WebSocket）と、フレームワーク非依存の UI コンポーネント。個人・非営利・年間売上 $1M 未満の企業は API キー不要の無料枠あり。
+- [DataPorium（英語）](https://dataporium.tech/api-docs) - 米国株の株価、企業財務、SEC 提出書類、インサイダー取引、空売り残高に加え、米国の経済・住宅データを提供する REST API とリモート MCP サーバー。API キーが必要で、有料プランのみ。
 
 ---
 
