@@ -40,6 +40,7 @@ Historical and streaming market data for research and apps.
 - [Nasdaq Data Link (Quandl)](https://data.nasdaq.com/) - Economic and alternative datasets marketplace.
 - [AKShare](https://akshare.akfamily.xyz/) ![](https://shvyac.github.io/b/akfamily/akshare.svg) - Python financial-data interfaces with strong China-market coverage. ([GitHub](https://github.com/akfamily/akshare))
 - [ccxt](https://github.com/ccxt/ccxt) ![](https://shvyac.github.io/b/ccxt/ccxt.svg) - Unified trading / market-data API across 100+ crypto exchanges and prediction markets (JS / TS, Python, C#, PHP, Go, Java, Rust).
+- [SiftingIO](https://sifting.io/docs) - Real-time REST/WebSocket data and historical REST data for US stocks and ETFs, forex, commodities, and crypto; account/API key required, with a capped free plan for evaluation and internal non-commercial use.
 - [CryptoRill](https://cryptorill.com) - Crypto market data API with REST and WebSocket price/history endpoints, plus framework-agnostic UI components. Free tier without an API key for individuals, non-profits, and companies under $1M annual revenue.
 
 - [AI K-Stock Data](https://aikstockdata.com/) - Free remote MCP server for Korean equities (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings); no API key. ([GitHub](https://github.com/na77tech-creator/aikstockdata))

@@ -40,6 +40,7 @@
 - [Nasdaq Data Link（Quandl）（英語）](https://data.nasdaq.com/) - 経済・オルタナティブデータセットのマーケットプレイス。
 - [AKShare（英語／中国語）](https://akshare.akfamily.xyz/) ![](https://shvyac.github.io/b/akfamily/akshare.svg) - 中国市場に強い Python 金融データインタフェース。（[GitHub](https://github.com/akfamily/akshare)）
 - [ccxt（英語）](https://github.com/ccxt/ccxt) ![](https://shvyac.github.io/b/ccxt/ccxt.svg) - 100以上の暗号資産取引所と予測市場を横断する統一取引／マーケットデータ API（JS／TS、Python、C#、PHP、Go、Java、Rust）。
+- [SiftingIO（英語）](https://sifting.io/docs) - 米国株式・ETF、FX、コモディティ、暗号資産のリアルタイム REST／WebSocket データと REST 経由のヒストリカルデータ。アカウントと API キーが必要で、評価・社内の非商用利用向けに上限付き無料プランがあります。
 - [CryptoRill（英語）](https://cryptorill.com) - 暗号資産のマーケットデータ API（REST／WebSocket）と、フレームワーク非依存の UI コンポーネント。個人・非営利・年間売上 $1M 未満の企業は API キー不要の無料枠あり。
 
 ---
