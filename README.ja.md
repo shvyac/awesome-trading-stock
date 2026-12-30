@@ -68,6 +68,7 @@
 - [backtrader（英語）](https://www.backtrader.com/) ![](https://shvyac.github.io/b/mementum/backtrader.svg) - 定番の Python バックテストライブラリ（成熟済みで近年の開発は少なめ）。（[GitHub](https://github.com/mementum/backtrader)）
 - [vectorbt（英語）](https://vectorbt.dev/) ![](https://shvyac.github.io/b/polakowo/vectorbt.svg) - 高速なベクトル化バックテストとポートフォリオ分析。（[GitHub](https://github.com/polakowo/vectorbt)）
 - [backtesting.py（英語）](https://kernc.github.io/backtesting.py/) ![](https://shvyac.github.io/b/kernc/backtesting.py.svg) - 軽量な Python バックテスター。（[GitHub](https://github.com/kernc/backtesting.py)）
+- [OpenBacktesting（英語）](https://docs.openbacktesting.com/) ![](https://shvyac.github.io/b/lucidcog/openbacktesting.svg) - pandas 統計とパラメータ最適化に対応した、単一資産向け Python 履歴バックテストフレームワーク。（[GitHub](https://github.com/lucidcog/openbacktesting)）
 - [Zipline Reloaded（英語）](https://github.com/stefan-jansen/zipline-reloaded) ![](https://shvyac.github.io/b/stefan-jansen/zipline-reloaded.svg) - Quantopian Zipline のメンテ継続フォーク。
 - [hftbacktest（英語）](https://github.com/nkaz001/hftbacktest) ![](https://shvyac.github.io/b/nkaz001/hftbacktest.svg) - 板の待ち行列位置・レイテンシ・L2/L3 板を考慮する高頻度／マーケットメイク向けバックテスター（Rust、Python）。
 - [StockSharp（英語）](https://stocksharp.com/) ![](https://shvyac.github.io/b/StockSharp/StockSharp.svg) - 株式・FX・暗号・オプション向けフル取引プラットフォーム（C#）。（[GitHub](https://github.com/StockSharp/StockSharp)）
