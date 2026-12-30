@@ -33,6 +33,7 @@ Historical and streaming market data for research and apps.
 - [yfinance](https://ranaroussi.github.io/yfinance/) ![](https://shvyac.github.io/b/ranaroussi/yfinance.svg) - Pythonic access to Yahoo Finance market data (community-maintained). ([GitHub](https://github.com/ranaroussi/yfinance))
 - [PhotonData](https://github.com/photon-research/photondata) ![](https://shvyac.github.io/b/photon-research/photondata.svg) - Collect historical stock, ETF, and futures bars in local Parquet files and query them with DuckDB. Some providers require credentials.
 - [Massive (formerly Polygon.io)](https://massive.com/) - Stocks, options, indices, forex, and futures REST + WebSocket market data (rebranded from Polygon.io; old domain redirects). ([MCP server](https://github.com/massive-com/mcp_massive) ![](https://shvyac.github.io/b/massive-com/mcp_massive.svg))
+- [GEX Levels API](https://gex-levels.com/api/docs) - Paid, private-use REST API for options positioning, including projected NQ and ES levels. Examples use synthetic data.
 - [Databento](https://databento.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/databento/databento-python.svg) - Pay-as-you-go historical and real-time market data (US equities, options, futures) direct from exchange feeds, with tick/order-book granularity. ([Python client](https://github.com/databento/databento-python))
 - [Tiingo](https://www.tiingo.com/) - End-of-day and IEX-backed equities data API.
 - [Alpha Vantage](https://www.alphavantage.co/) - Stock, forex, and crypto APIs with a free developer tier.
