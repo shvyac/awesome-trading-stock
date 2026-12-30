@@ -141,6 +141,7 @@
 - [SEC EDGAR APIs（英語）](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - 提出履歴・XBRL JSON の公式 API（`data.sec.gov`）。
 - [FinanceToolkit（英語）](https://github.com/JerBouma/FinanceToolkit) ![](https://shvyac.github.io/b/JerBouma/FinanceToolkit.svg) - 財務諸表分析・財務比率・バリュエーション・リスク／パフォーマンス指標を透明に計算する Python ツールキット（MCP サーバーあり）。
 - [EdgarTools（英語）](https://github.com/dgunning/edgartools) ![](https://shvyac.github.io/b/dgunning/edgartools.svg) - SEC EDGAR 提出書類（10-K／10-Q／8-K、XBRL 財務データ、Form 4、13F など）を読み込み・分析する Python ライブラリ（MIT）。
+- [Chief Index（英語）](https://chiefindex.com) ![](https://shvyac.github.io/b/amosWeiskopf/chiefindex-ceo-benchmarks.svg) - 9,097社の上場企業について、Form 8-KのCEO交代、Form 4のインサイダー取引、13Fの著名投資家の保有状況を収録したオープンなSEC EDGARデータベース。[CC BY 4.0のCEOベンチマークCSV](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)も提供。
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/) - 金融庁の電子開示システム（有価証券報告書など）。
 - [EDINET API 操作ガイド等](https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WEEK0060.html) - 公式 API／タクソノミ文書。
 - [FRED（英語）](https://fred.stlouisfed.org/) - 米連邦準備の経済データ（マクロ時系列＋API）。

@@ -143,6 +143,7 @@ Regulatory disclosure portals and structured fundamentals.
 - [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - Official submissions and XBRL JSON APIs (`data.sec.gov`).
 - [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) ![](https://shvyac.github.io/b/JerBouma/FinanceToolkit.svg) - Transparent Python toolkit for financial-statement analysis, ratios, valuation, and risk / performance metrics (includes an MCP server).
 - [EdgarTools](https://github.com/dgunning/edgartools) ![](https://shvyac.github.io/b/dgunning/edgartools.svg) - Python library for reading and analyzing SEC EDGAR filings (10-K / 10-Q / 8-K, XBRL financials, Form 4, 13F) (MIT).
+- [Chief Index](https://chiefindex.com) ![](https://shvyac.github.io/b/amosWeiskopf/chiefindex-ceo-benchmarks.svg) - Open SEC EDGAR database of 9,097 public companies, Form 8-K CEO transitions, Form 4 insider activity, 13F superinvestor holdings, and [CC BY 4.0 CEO benchmark CSVs](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks).
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/) - Japan FSA electronic disclosure system (有価証券報告書など).
 - [EDINET API guides](https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WEEK0060.html) - Official API / taxonomy documentation (Japanese).
 - [FRED](https://fred.stlouisfed.org/) - Federal Reserve Economic Data (macro time series + API).
