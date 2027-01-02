@@ -58,6 +58,7 @@ Visualization and interactive analysis.
 - [Pairlens](https://pairlens.finance/) ![](https://shvyac.github.io/b/Pairlens/trading-terminal.svg) - Free, source-available terminal with configurable charts, Python indicators and paper trading. ([GitHub](https://github.com/Pairlens/trading-terminal))
 - [mplfinance](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - Matplotlib candlestick and OHLC plotting for pandas (no commits since Aug 2024).
 - [TraderSight](https://www.tradersight.com/) - End-of-day US stock and ETF screener for reviewing ranked swing-trading setups and daily charts.
+- [Sidechair Trading](https://sidechair.trading/) - Browser charts for 149 markets that run most Pine Script v5 and v6 scripts, with backtests, bar replay and footprint. Freemium.
 
 ---
 
