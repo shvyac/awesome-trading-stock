@@ -141,6 +141,7 @@
 - [SEC EDGAR APIs（英語）](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - 提出履歴・XBRL JSON の公式 API（`data.sec.gov`）。
 - [FinanceToolkit（英語）](https://github.com/JerBouma/FinanceToolkit) ![](https://shvyac.github.io/b/JerBouma/FinanceToolkit.svg) - 財務諸表分析・財務比率・バリュエーション・リスク／パフォーマンス指標を透明に計算する Python ツールキット（MCP サーバーあり）。
 - [EdgarTools（英語）](https://github.com/dgunning/edgartools) ![](https://shvyac.github.io/b/dgunning/edgartools.svg) - SEC EDGAR 提出書類（10-K／10-Q／8-K、XBRL 財務データ、Form 4、13F など）を読み込み・分析する Python ライブラリ（MIT）。
+- [Earnings Call Transcript Scraper (Apify)（英語）](https://apify.com/johnvc/earnings-call-transcript-api) - 話者別の決算説明会の書き起こしと、解析済みのSEC 8-K提出書類をJSONで返すAPI／MCPツール（レコード単位の従量課金）。
 - [Chief Index（英語）](https://chiefindex.com) ![](https://shvyac.github.io/b/amosWeiskopf/chiefindex-ceo-benchmarks.svg) - 9,097社の上場企業について、Form 8-KのCEO交代、Form 4のインサイダー取引、13Fの著名投資家の保有状況を収録したオープンなSEC EDGARデータベース。[CC BY 4.0のCEOベンチマークCSV](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)も提供。
 - [DisconfirmAI（英語）](https://disconfirmai.com/en) - 投資仮説を立てる前に、開示書類や一次資料から反証を探すAI投資調査・読解プラットフォーム。Reading、Research、Radar、バリュエーションツールを提供。
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/) - 金融庁の電子開示システム（有価証券報告書など）。
