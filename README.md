@@ -34,7 +34,7 @@ Historical and streaming market data for research and apps.
 - [PhotonData](https://github.com/photon-research/photondata) ![](https://shvyac.github.io/b/photon-research/photondata.svg) - Collect historical stock, ETF, and futures bars in local Parquet files and query them with DuckDB. Some providers require credentials.
 - [Massive (formerly Polygon.io)](https://massive.com/) - Stocks, options, indices, forex, and futures REST + WebSocket market data (rebranded from Polygon.io; old domain redirects). ([MCP server](https://github.com/massive-com/mcp_massive) ![](https://shvyac.github.io/b/massive-com/mcp_massive.svg))
 - [GEX Levels API](https://gex-levels.com/api/docs) - Paid, private-use REST API for options positioning, including projected NQ and ES levels. Examples use synthetic data.
-- [Databento](https://databento.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/databento/databento-python.svg) - Pay-as-you-go historical and real-time market data (US equities, options, futures) direct from exchange feeds, with tick/order-book granularity. ([Python client](https://github.com/databento/databento-python))
+- [Databento](https://databento.com/) ![](https://shvyac.github.io/b/databento/databento-python.svg) - Pay-as-you-go historical and real-time market data (US equities, options, futures) direct from exchange feeds, with tick/order-book granularity. ([Python client](https://github.com/databento/databento-python))
 - [Tiingo](https://www.tiingo.com/) - End-of-day and IEX-backed equities data API.
 - [Alpha Vantage](https://www.alphavantage.co/) - Stock, forex, and crypto APIs with a free developer tier.
 - [Nasdaq Data Link (Quandl)](https://data.nasdaq.com/) - Economic and alternative datasets marketplace.
@@ -58,7 +58,7 @@ Visualization and interactive analysis.
 - [Pairlens](https://pairlens.finance/) ![](https://shvyac.github.io/b/Pairlens/trading-terminal.svg) - Free, source-available terminal with configurable charts, Python indicators and paper trading. ([GitHub](https://github.com/Pairlens/trading-terminal))
 - [mplfinance](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - Matplotlib candlestick and OHLC plotting for pandas (no commits since Aug 2024).
 - [TraderSight](https://www.tradersight.com/) - End-of-day US stock and ETF screener for reviewing ranked swing-trading setups and daily charts.
-- [Sidechair Trading](https://sidechair.trading/) - Browser charts for 149 markets that run most Pine Script v5 and v6 scripts, with backtests, bar replay and footprint. Freemium.
+- [Sidechair Trading](https://sidechair.trading/) ![](https://shvyac.github.io/b/new.svg) - Browser charts for 149 markets that run most Pine Script v5 and v6 scripts, with backtests, bar replay and footprint. Freemium.
 
 ---
 
@@ -80,7 +80,7 @@ Event-driven and vectorized engines for strategy research (paper / sim first).
 - [Hummingbot](https://hummingbot.org/) ![](https://shvyac.github.io/b/hummingbot/hummingbot.svg) - Open-source framework for building and running crypto market-making and arbitrage bots across CEX / DEX connectors. ([GitHub](https://github.com/hummingbot/hummingbot))
 - [Lumibot](https://github.com/Lumiwealth/lumibot) ![](https://shvyac.github.io/b/Lumiwealth/lumibot.svg) - Python trading framework for backtesting, paper, and live trading across multiple brokers (stocks, options, futures, forex, crypto), with LLM-agent integrations.
 - [bt](https://pmorissette.github.io/bt/) ![](https://shvyac.github.io/b/pmorissette/bt.svg) - Flexible Python backtesting framework that composes strategies from reusable algos in a tree structure. ([GitHub](https://github.com/pmorissette/bt))
-- [PyBroker](https://www.pybroker.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/edtechre/pybroker.svg) - Python algorithmic-trading framework focused on machine-learning strategies, with a fast NumPy/Numba backtest engine and walk-forward analysis. ([GitHub](https://github.com/edtechre/pybroker))
+- [PyBroker](https://www.pybroker.com/) ![](https://shvyac.github.io/b/edtechre/pybroker.svg) - Python algorithmic-trading framework focused on machine-learning strategies, with a fast NumPy/Numba backtest engine and walk-forward analysis. ([GitHub](https://github.com/edtechre/pybroker))
 - [PhotonTest](https://github.com/photon-research/photontest) ![](https://shvyac.github.io/b/photon-research/photontest.svg) - Run several strategies in one account with shared cash, costs, and position limits. Supports Python and RealTest-style scripts.
 
 ---
@@ -93,7 +93,7 @@ Official or widely used broker / gateway documentation (check local regs and acc
 - [Interactive Brokers — TWS API](https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/) - Multi-asset broker API via TWS / IB Gateway (recent versions use Protobuf messaging; Python 3.11+).
 - [ib_async](https://github.com/ib-api-reloaded/ib_async) ![](https://shvyac.github.io/b/ib-api-reloaded/ib_async.svg) - Community-maintained successor to ib_insync: friendly Python (asyncio) wrapper around the IB TWS API. (The original [ib_insync](https://github.com/erdewit/ib_insync) ![](https://shvyac.github.io/b/erdewit/ib_insync.svg) repo is archived.)
 - [Tradier API](https://docs.tradier.com/) - Brokerage REST + streaming API for US equities and options (docs moved from documentation.tradier.com).
-- [schwab-py](https://schwab-py.readthedocs.io/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/alexgolec/schwab-py.svg) - Unofficial Python wrapper for the Charles Schwab Trader API (successor path for former TD Ameritrade API users): OAuth, quotes, streaming, and order placement. ([GitHub](https://github.com/alexgolec/schwab-py))
+- [schwab-py](https://schwab-py.readthedocs.io/) ![](https://shvyac.github.io/b/alexgolec/schwab-py.svg) - Unofficial Python wrapper for the Charles Schwab Trader API (successor path for former TD Ameritrade API users): OAuth, quotes, streaming, and order placement. ([GitHub](https://github.com/alexgolec/schwab-py))
 - [kabuステーション API](https://kabucom.github.io/kabusapi/ptal/) ![](https://shvyac.github.io/b/kabucom/kabusapi.svg) - Japanese equities / derivatives API (三菱UFJ eスマート証券). ([GitHub](https://github.com/kabucom/kabusapi))
 
 ---
@@ -106,7 +106,7 @@ Indicators and signal helpers.
 - [pandas-ta](https://pypi.org/project/pandas-ta/) - Technical indicators as a pandas DataFrame extension (original GitHub repo and pandas-ta.dev site no longer available; latest PyPI release is 0.4.71b0 beta from Sep 2025, Python 3.12+).
 - [ta](https://github.com/bukosabino/ta) ![](https://shvyac.github.io/b/bukosabino/ta.svg) - Technical analysis indicators in pandas / NumPy.
 - [Kand](https://github.com/kand-ta/kand) ![](https://shvyac.github.io/b/kand-ta/kand.svg) - Fast technical analysis (Rust / Python / WASM).
-- [talipp](https://github.com/nardew/talipp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/nardew/talipp.svg) - Incremental technical-analysis library for Python: indicators update in O(1) as new bars arrive, suited to streaming / live trading.
+- [talipp](https://github.com/nardew/talipp) ![](https://shvyac.github.io/b/nardew/talipp.svg) - Incremental technical-analysis library for Python: indicators update in O(1) as new bars arrive, suited to streaming / live trading.
 
 ---
 
@@ -124,15 +124,16 @@ Research stacks for factor models, ML workflows, and portfolio analytics.
 - [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) ![](https://shvyac.github.io/b/AI4Finance-Foundation/FinRobot.svg) - Open-source AI agent platform for financial applications.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) ![](https://shvyac.github.io/b/AI4Finance-Foundation/FinRL.svg) - Deep reinforcement learning framework for quantitative finance (train / test / trade pipeline, market environments) by AI4Finance.
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) ![](https://shvyac.github.io/b/TauricResearch/TradingAgents.svg) - Multi-agent LLM trading research framework.
-- [Kronos](https://github.com/shiyu-coder/Kronos) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/shiyu-coder/Kronos.svg) - Open-source foundation model pre-trained on financial K-line (candlestick) sequences, for price / volatility forecasting and synthetic data generation.
-- [RD-Agent](https://rdagent.readthedocs.io/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/RD-Agent.svg) - Microsoft's LLM-agent framework for automating data-driven R&D, including quant factor and model mining on top of Qlib (RD-Agent(Q)). ([GitHub](https://github.com/microsoft/RD-Agent))
+- [Kronos](https://github.com/shiyu-coder/Kronos) ![](https://shvyac.github.io/b/shiyu-coder/Kronos.svg) - Open-source foundation model pre-trained on financial K-line (candlestick) sequences, for price / volatility forecasting and synthetic data generation.
+- [RD-Agent](https://rdagent.readthedocs.io/) ![](https://shvyac.github.io/b/microsoft/RD-Agent.svg) - Microsoft's LLM-agent framework for automating data-driven R&D, including quant factor and model mining on top of Qlib (RD-Agent(Q)). ([GitHub](https://github.com/microsoft/RD-Agent))
 - [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) ![](https://shvyac.github.io/b/virattt/ai-hedge-fund.svg) - Educational multi-agent LLM hedge-fund simulation: investor-persona, valuation, sentiment, and risk agents produce trading signals with a backtester (no real trading).
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ![](https://shvyac.github.io/b/HKUDS/Vibe-Trading.svg) - Open-source personal LLM trading agent (HKU Data Intelligence Lab): natural-language strategy research, backtesting, and MCP integration.
+- [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tradermonty/claude-trading-skills.svg) - Claude Code skills for equity investors and traders: market analysis, technical charting, economic calendars, screeners, and strategy development (MIT; educational, not financial advice).
 - [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ![](https://shvyac.github.io/b/ZhuLinsen/daily_stock_analysis.svg) - LLM-powered multi-market stock analysis system (strong China A-share focus): multi-source quotes, real-time news, decision dashboard, and automated notifications with free scheduled runs.
 - [TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) ![](https://shvyac.github.io/b/TradeMaster-NTU/TradeMaster.svg) - RL-oriented quantitative trading platform (NTU).
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) ![](https://shvyac.github.io/b/OpenByteInc/QuantDinger.svg) - Self-hosted workspace for AI-assisted research, Python strategy backtesting and paper trading. ([GitHub](https://github.com/OpenByteInc/QuantDinger))
-- [ArcticDB](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Serverless DataFrame database from Man Group for versioned time-series data on S3 or LMDB. Source-available (BSL 1.1): production / business use needs a paid license.
-- [csp](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Point72/csp.svg) - Reactive stream-processing library from Point72 (C++ engine, Python API): the same event-driven code runs in simulation and in real time.
+- [ArcticDB](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Serverless DataFrame database from Man Group for versioned time-series data on S3 or LMDB. Source-available (BSL 1.1): production / business use needs a paid license.
+- [csp](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/Point72/csp.svg) - Reactive stream-processing library from Point72 (C++ engine, Python API): the same event-driven code runs in simulation and in real time.
 
 ---
 
@@ -144,7 +145,7 @@ Regulatory disclosure portals and structured fundamentals.
 - [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - Official submissions and XBRL JSON APIs (`data.sec.gov`).
 - [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) ![](https://shvyac.github.io/b/JerBouma/FinanceToolkit.svg) - Transparent Python toolkit for financial-statement analysis, ratios, valuation, and risk / performance metrics (includes an MCP server).
 - [EdgarTools](https://github.com/dgunning/edgartools) ![](https://shvyac.github.io/b/dgunning/edgartools.svg) - Python library for reading and analyzing SEC EDGAR filings (10-K / 10-Q / 8-K, XBRL financials, Form 4, 13F) (MIT).
-- [Earnings Call Transcript Scraper (Apify)](https://apify.com/johnvc/earnings-call-transcript-api) - Speaker-tagged earnings call transcripts and parsed SEC 8-K filings as JSON, over an API or MCP (paid per record).
+- [Earnings Call Transcript Scraper (Apify)](https://apify.com/johnvc/earnings-call-transcript-api) ![](https://shvyac.github.io/b/new.svg) - Speaker-tagged earnings call transcripts and parsed SEC 8-K filings as JSON, over an API or MCP (paid per record).
 - [Chief Index](https://chiefindex.com) ![](https://shvyac.github.io/b/amosWeiskopf/chiefindex-ceo-benchmarks.svg) - Open SEC EDGAR database of 9,097 public companies, Form 8-K CEO transitions, Form 4 insider activity, 13F superinvestor holdings, and [CC BY 4.0 CEO benchmark CSVs](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks).
 - [DisconfirmAI](https://disconfirmai.com/en) - AI investment research and reading platform that seeks counter-evidence in filings and primary sources before forming a thesis; Reading, Research, Radar and valuation tools.
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/) - Japan FSA electronic disclosure system (有価証券報告書など).
@@ -173,7 +174,7 @@ Learning material and paper collections (still not advice).
 
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) ![](https://shvyac.github.io/b/stefan-jansen/machine-learning-for-trading.svg) - Code / notebooks companion to Jansen’s ML-for-trading book (3rd edition: from data sourcing to live execution). ([ml4trading.io](https://ml4trading.io))
 - [Quantopian Lectures (archived)](https://github.com/quantopian/research_public) ![](https://shvyac.github.io/b/quantopian/research_public.svg) - Classic lecture notebooks on factors and pipelines.
-- [J.P. Morgan Python Training](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - Introductory notebooks on numerical computing and data visualization in Python, written for J.P. Morgan business analysts and traders.
+- [J.P. Morgan Python Training](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - Introductory notebooks on numerical computing and data visualization in Python, written for J.P. Morgan business analysts and traders.
 - [Awesome LLM Quantitative Trading Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ![](https://shvyac.github.io/b/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers.svg) - Papers on LLM-based quantitative trading.
 - [SSRN](https://papers.ssrn.com/) - Working papers across finance and economics.
 
