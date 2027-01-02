@@ -35,6 +35,7 @@ Historical and streaming market data for research and apps.
 - [Massive (formerly Polygon.io)](https://massive.com/) - Stocks, options, indices, forex, and futures REST + WebSocket market data (rebranded from Polygon.io; old domain redirects). ([MCP server](https://github.com/massive-com/mcp_massive) ![](https://shvyac.github.io/b/massive-com/mcp_massive.svg))
 - [GEX Levels API](https://gex-levels.com/api/docs) - Paid, private-use REST API for options positioning, including projected NQ and ES levels. Examples use synthetic data.
 - [Databento](https://databento.com/) ![](https://shvyac.github.io/b/databento/databento-python.svg) - Pay-as-you-go historical and real-time market data (US equities, options, futures) direct from exchange feeds, with tick/order-book granularity. ([Python client](https://github.com/databento/databento-python))
+- [tickstream](https://tick-stream.xyz/docs) - REST and WebSocket API for CME, CBOT, NYMEX and COMEX futures ticks and order book depth, plus US options chains; API key required, with a free plan that is delayed by 15 minutes. ([Python client](https://github.com/Alx90s/tickstream-python), [MCP server](https://github.com/Alx90s/tickstream-mcp))
 - [Tiingo](https://www.tiingo.com/) - End-of-day and IEX-backed equities data API.
 - [Alpha Vantage](https://www.alphavantage.co/) - Stock, forex, and crypto APIs with a free developer tier.
 - [Nasdaq Data Link (Quandl)](https://data.nasdaq.com/) - Economic and alternative datasets marketplace.
