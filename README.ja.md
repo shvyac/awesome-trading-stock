@@ -35,6 +35,7 @@
 - [Massive（旧 Polygon.io）（英語）](https://massive.com/) - 株式・オプション・指数・FX・先物の REST／WebSocket マーケットデータ（Polygon.io から改称。旧ドメインはリダイレクト）。（[MCP サーバー](https://github.com/massive-com/mcp_massive) ![](https://shvyac.github.io/b/massive-com/mcp_massive.svg)）
 - [GEX Levels API（英語）](https://gex-levels.com/api/docs) - オプションのポジショニングや、NQ・ES向けに換算した価格水準を取得できる個人利用向けの有料REST API。サンプルには合成データを使用。
 - [Databento（英語）](https://databento.com/) ![](https://shvyac.github.io/b/databento/databento-python.svg) - 取引所フィード直結の従量課金型ヒストリカル／リアルタイム市場データ（米国株・オプション・先物）。ティック・板情報レベルまで取得可能。（[Python クライアント](https://github.com/databento/databento-python)）
+- [tickstream（英語）](https://tick-stream.xyz/docs) - CME・CBOT・NYMEX・COMEX 先物のティックと板情報、米国オプションチェーンを取得できる REST／WebSocket API。API キーが必要で、15 分遅延の無料プランあり。（[Python クライアント](https://github.com/Alx90s/tickstream-python)、[MCP サーバー](https://github.com/Alx90s/tickstream-mcp)）
 - [Tiingo（英語）](https://www.tiingo.com/) - 終値および IEX 系株式データ API。
 - [Alpha Vantage（英語）](https://www.alphavantage.co/) - 株式・FX・暗号資産 API（無料開発者枠あり）。
 - [Nasdaq Data Link（Quandl）（英語）](https://data.nasdaq.com/) - 経済・オルタナティブデータセットのマーケットプレイス。
