@@ -56,6 +56,7 @@
 - [Pairlens（英語）](https://pairlens.finance/) ![](https://shvyac.github.io/b/Pairlens/trading-terminal.svg) - カスタマイズ可能なチャート、Python インジケーター、模擬取引を備えた、無料のソースアベイラブル（source-available）ターミナル。（[GitHub](https://github.com/Pairlens/trading-terminal)）
 - [mplfinance（英語）](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - pandas 向け Matplotlib ローソク足／OHLC 描画（2024年8月以降コミットなし）。
 - [TraderSight（英語）](https://www.tradersight.com/) - 米国株式とETFの日次終値ベースのスクリーナー。スイングトレードの候補と日足チャートを確認できる。
+- [Sidechair Trading（英語）](https://sidechair.trading/) - 149 市場に対応したブラウザチャート。Pine Script v5・v6 のスクリプトの大半がそのまま動き、バックテスト、バーリプレイ、フットプリントに対応。フリーミアム。
 
 ---
 
