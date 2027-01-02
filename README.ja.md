@@ -34,7 +34,7 @@
 - [PhotonData](https://github.com/photon-research/photondata) ![](https://shvyac.github.io/b/photon-research/photondata.svg) - 株式・ETF・先物の履歴データをローカルの Parquet ファイルに保存し、DuckDB で検索できる。一部のデータ提供元では認証情報が必要。
 - [Massive（旧 Polygon.io）（英語）](https://massive.com/) - 株式・オプション・指数・FX・先物の REST／WebSocket マーケットデータ（Polygon.io から改称。旧ドメインはリダイレクト）。（[MCP サーバー](https://github.com/massive-com/mcp_massive) ![](https://shvyac.github.io/b/massive-com/mcp_massive.svg)）
 - [GEX Levels API（英語）](https://gex-levels.com/api/docs) - オプションのポジショニングや、NQ・ES向けに換算した価格水準を取得できる個人利用向けの有料REST API。サンプルには合成データを使用。
-- [Databento（英語）](https://databento.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/databento/databento-python.svg) - 取引所フィード直結の従量課金型ヒストリカル／リアルタイム市場データ（米国株・オプション・先物）。ティック・板情報レベルまで取得可能。（[Python クライアント](https://github.com/databento/databento-python)）
+- [Databento（英語）](https://databento.com/) ![](https://shvyac.github.io/b/databento/databento-python.svg) - 取引所フィード直結の従量課金型ヒストリカル／リアルタイム市場データ（米国株・オプション・先物）。ティック・板情報レベルまで取得可能。（[Python クライアント](https://github.com/databento/databento-python)）
 - [Tiingo（英語）](https://www.tiingo.com/) - 終値および IEX 系株式データ API。
 - [Alpha Vantage（英語）](https://www.alphavantage.co/) - 株式・FX・暗号資産 API（無料開発者枠あり）。
 - [Nasdaq Data Link（Quandl）（英語）](https://data.nasdaq.com/) - 経済・オルタナティブデータセットのマーケットプレイス。
@@ -56,7 +56,7 @@
 - [Pairlens（英語）](https://pairlens.finance/) ![](https://shvyac.github.io/b/Pairlens/trading-terminal.svg) - カスタマイズ可能なチャート、Python インジケーター、模擬取引を備えた、無料のソースアベイラブル（source-available）ターミナル。（[GitHub](https://github.com/Pairlens/trading-terminal)）
 - [mplfinance（英語）](https://github.com/matplotlib/mplfinance) ![](https://shvyac.github.io/b/matplotlib/mplfinance.svg) - pandas 向け Matplotlib ローソク足／OHLC 描画（2024年8月以降コミットなし）。
 - [TraderSight（英語）](https://www.tradersight.com/) - 米国株式とETFの日次終値ベースのスクリーナー。スイングトレードの候補と日足チャートを確認できる。
-- [Sidechair Trading（英語）](https://sidechair.trading/) - 149 市場に対応したブラウザチャート。Pine Script v5・v6 のスクリプトの大半がそのまま動き、バックテスト、バーリプレイ、フットプリントに対応。フリーミアム。
+- [Sidechair Trading（英語）](https://sidechair.trading/) ![](https://shvyac.github.io/b/new.svg) - 149 市場に対応したブラウザチャート。Pine Script v5・v6 のスクリプトの大半がそのまま動き、バックテスト、バーリプレイ、フットプリントに対応。フリーミアム。
 
 ---
 
@@ -78,7 +78,7 @@
 - [Hummingbot（英語）](https://hummingbot.org/) ![](https://shvyac.github.io/b/hummingbot/hummingbot.svg) - CEX／DEX コネクタ経由で暗号資産のマーケットメイク・裁定ボットを構築・運用するオープンソースフレームワーク。（[GitHub](https://github.com/hummingbot/hummingbot)）
 - [Lumibot（英語）](https://github.com/Lumiwealth/lumibot) ![](https://shvyac.github.io/b/Lumiwealth/lumibot.svg) - バックテスト・ペーパー・実運用を複数ブローカー（株式・オプション・先物・FX・暗号資産）で扱える Python トレーディングフレームワーク。LLM エージェント連携あり。
 - [bt（英語）](https://pmorissette.github.io/bt/) ![](https://shvyac.github.io/b/pmorissette/bt.svg) - 再利用可能な algo をツリー構造で組み合わせて戦略を構成する柔軟な Python バックテストフレームワーク。（[GitHub](https://github.com/pmorissette/bt)）
-- [PyBroker（英語）](https://www.pybroker.com/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/edtechre/pybroker.svg) - 機械学習戦略に重点を置いた Python アルゴリズム取引フレームワーク。NumPy／Numba による高速バックテストエンジンとウォークフォワード分析を備える。（[GitHub](https://github.com/edtechre/pybroker)）
+- [PyBroker（英語）](https://www.pybroker.com/) ![](https://shvyac.github.io/b/edtechre/pybroker.svg) - 機械学習戦略に重点を置いた Python アルゴリズム取引フレームワーク。NumPy／Numba による高速バックテストエンジンとウォークフォワード分析を備える。（[GitHub](https://github.com/edtechre/pybroker)）
 - [PhotonTest](https://github.com/photon-research/photontest) ![](https://shvyac.github.io/b/photon-research/photontest.svg) - 複数の戦略を同じ口座でバックテストし、資金・取引コスト・ポジション制限をまとめて扱う。Python と RealTest 形式に近いスクリプトに対応。
 
 ---
@@ -91,7 +91,7 @@
 - [Interactive Brokers — TWS API（英語）](https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/) - TWS／IB Gateway 経由のマルチアセット API（最近のバージョンは Protobuf メッセージング、Python 3.11 以上）。
 - [ib_async（英語）](https://github.com/ib-api-reloaded/ib_async) ![](https://shvyac.github.io/b/ib-api-reloaded/ib_async.svg) - ib_insync のコミュニティ後継。IB TWS API 向けの扱いやすい Python（asyncio）ラッパー。（元の [ib_insync](https://github.com/erdewit/ib_insync) ![](https://shvyac.github.io/b/erdewit/ib_insync.svg) リポジトリはアーカイブ済み）
 - [Tradier API（英語）](https://docs.tradier.com/) - 米国株・オプション向けのブローカー REST／ストリーミング API（documentation.tradier.com から移転）。
-- [schwab-py（英語）](https://schwab-py.readthedocs.io/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/alexgolec/schwab-py.svg) - Charles Schwab Trader API の非公式 Python ラッパー（旧 TD Ameritrade API 利用者の移行先）。OAuth・クォート・ストリーミング・発注に対応。（[GitHub](https://github.com/alexgolec/schwab-py)）
+- [schwab-py（英語）](https://schwab-py.readthedocs.io/) ![](https://shvyac.github.io/b/alexgolec/schwab-py.svg) - Charles Schwab Trader API の非公式 Python ラッパー（旧 TD Ameritrade API 利用者の移行先）。OAuth・クォート・ストリーミング・発注に対応。（[GitHub](https://github.com/alexgolec/schwab-py)）
 - [kabuステーション API](https://kabucom.github.io/kabusapi/ptal/) ![](https://shvyac.github.io/b/kabucom/kabusapi.svg) - 国内株式／派生商品向け API（三菱UFJ eスマート証券）。（[GitHub](https://github.com/kabucom/kabusapi)）
 
 ---
@@ -104,7 +104,7 @@
 - [pandas-ta（英語）](https://pypi.org/project/pandas-ta/) - pandas DataFrame 拡張としてのテクニカル指標（元の GitHub リポジトリと pandas-ta.dev サイトは閲覧不可。PyPI の最新は 2025年9月の 0.4.71b0 ベータ、Python 3.12 以上）。
 - [ta（英語）](https://github.com/bukosabino/ta) ![](https://shvyac.github.io/b/bukosabino/ta.svg) - pandas／NumPy ベースのテクニカル指標。
 - [Kand（英語）](https://github.com/kand-ta/kand) ![](https://shvyac.github.io/b/kand-ta/kand.svg) - 高速テクニカル分析（Rust／Python／WASM）。
-- [talipp（英語）](https://github.com/nardew/talipp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/nardew/talipp.svg) - Python 向けインクリメンタル型テクニカル分析ライブラリ。新しい足の到着ごとに指標を O(1) で更新でき、ストリーミング／実運用向き。
+- [talipp（英語）](https://github.com/nardew/talipp) ![](https://shvyac.github.io/b/nardew/talipp.svg) - Python 向けインクリメンタル型テクニカル分析ライブラリ。新しい足の到着ごとに指標を O(1) で更新でき、ストリーミング／実運用向き。
 
 ---
 
@@ -122,15 +122,16 @@
 - [FinRobot（英語）](https://github.com/AI4Finance-Foundation/FinRobot) ![](https://shvyac.github.io/b/AI4Finance-Foundation/FinRobot.svg) - 金融アプリ向けオープンソース AI エージェント基盤。
 - [FinRL（英語）](https://github.com/AI4Finance-Foundation/FinRL) ![](https://shvyac.github.io/b/AI4Finance-Foundation/FinRL.svg) - 定量ファイナンス向けの深層強化学習フレームワーク（学習／検証／取引パイプライン、市場環境）。AI4Finance 製。
 - [TradingAgents（英語）](https://github.com/TauricResearch/TradingAgents) ![](https://shvyac.github.io/b/TauricResearch/TradingAgents.svg) - マルチエージェント LLM トレーディング研究フレームワーク。
-- [Kronos（英語）](https://github.com/shiyu-coder/Kronos) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/shiyu-coder/Kronos.svg) - 金融の K 線（ローソク足）系列で事前学習したオープンソースの基盤モデル。価格・ボラティリティ予測や合成データ生成に利用できる。
-- [RD-Agent（英語）](https://rdagent.readthedocs.io/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/RD-Agent.svg) - データ駆動型 R&D を自動化する Microsoft の LLM エージェントフレームワーク。Qlib 上でのクオンツ・ファクター／モデル探索（RD-Agent(Q)）を含む。（[GitHub](https://github.com/microsoft/RD-Agent)）
+- [Kronos（英語）](https://github.com/shiyu-coder/Kronos) ![](https://shvyac.github.io/b/shiyu-coder/Kronos.svg) - 金融の K 線（ローソク足）系列で事前学習したオープンソースの基盤モデル。価格・ボラティリティ予測や合成データ生成に利用できる。
+- [RD-Agent（英語）](https://rdagent.readthedocs.io/) ![](https://shvyac.github.io/b/microsoft/RD-Agent.svg) - データ駆動型 R&D を自動化する Microsoft の LLM エージェントフレームワーク。Qlib 上でのクオンツ・ファクター／モデル探索（RD-Agent(Q)）を含む。（[GitHub](https://github.com/microsoft/RD-Agent)）
 - [AI Hedge Fund（英語）](https://github.com/virattt/ai-hedge-fund) ![](https://shvyac.github.io/b/virattt/ai-hedge-fund.svg) - 教育目的のマルチエージェント LLM ヘッジファンド・シミュレーション。著名投資家ペルソナ・バリュエーション・センチメント・リスク管理の各エージェントが売買シグナルを出し、バックテスターで検証（実取引は行わない）。
 - [Vibe-Trading（英語）](https://github.com/HKUDS/Vibe-Trading) ![](https://shvyac.github.io/b/HKUDS/Vibe-Trading.svg) - オープンソースの個人向け LLM トレーディングエージェント（香港大学 Data Intelligence Lab）。自然言語での戦略リサーチ、バックテスト、MCP 連携。
+- [claude-trading-skills（英語）](https://github.com/tradermonty/claude-trading-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/tradermonty/claude-trading-skills.svg) - 株式投資家・トレーダー向けの Claude Code スキル集。市場分析、テクニカルチャート、経済指標カレンダー、スクリーナー、戦略開発に対応（MIT。教育目的で、投資助言ではありません）。
 - [daily_stock_analysis（中国語／英語）](https://github.com/ZhuLinsen/daily_stock_analysis) ![](https://shvyac.github.io/b/ZhuLinsen/daily_stock_analysis.svg) - LLM 駆動のマルチマーケット株式分析システム（中国 A 株中心）。複数ソースの相場・リアルタイムニュース・意思決定ダッシュボード・自動通知、無料の定期実行に対応。
 - [TradeMaster（英語）](https://github.com/TradeMaster-NTU/TradeMaster) ![](https://shvyac.github.io/b/TradeMaster-NTU/TradeMaster.svg) - 強化学習志向の定量取引プラットフォーム（NTU）。
 - [QuantDinger](https://github.com/OpenByteInc/QuantDinger) ![](https://shvyac.github.io/b/OpenByteInc/QuantDinger.svg) - AI を活用した市場調査、Python 戦略のバックテスト、ペーパートレードに対応するセルフホスト型のプラットフォーム。([GitHub](https://github.com/OpenByteInc/QuantDinger))
-- [ArcticDB（英語）](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Man Group 製のサーバーレス DataFrame データベース。時系列データを S3 や LMDB にバージョン付きで保存できる。ソース公開（BSL 1.1）で、本番・業務利用には有償ライセンスが必要。
-- [csp（英語）](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Point72/csp.svg) - Point72 製のリアクティブなストリーム処理ライブラリ（C++ エンジン、Python API）。同じイベント駆動コードをシミュレーションとリアルタイムの両方で動かせる。
+- [ArcticDB（英語）](https://github.com/man-group/ArcticDB) ![](https://shvyac.github.io/b/man-group/ArcticDB.svg) - Man Group 製のサーバーレス DataFrame データベース。時系列データを S3 や LMDB にバージョン付きで保存できる。ソース公開（BSL 1.1）で、本番・業務利用には有償ライセンスが必要。
+- [csp（英語）](https://github.com/Point72/csp) ![](https://shvyac.github.io/b/Point72/csp.svg) - Point72 製のリアクティブなストリーム処理ライブラリ（C++ エンジン、Python API）。同じイベント駆動コードをシミュレーションとリアルタイムの両方で動かせる。
 
 ---
 
@@ -142,7 +143,7 @@
 - [SEC EDGAR APIs（英語）](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - 提出履歴・XBRL JSON の公式 API（`data.sec.gov`）。
 - [FinanceToolkit（英語）](https://github.com/JerBouma/FinanceToolkit) ![](https://shvyac.github.io/b/JerBouma/FinanceToolkit.svg) - 財務諸表分析・財務比率・バリュエーション・リスク／パフォーマンス指標を透明に計算する Python ツールキット（MCP サーバーあり）。
 - [EdgarTools（英語）](https://github.com/dgunning/edgartools) ![](https://shvyac.github.io/b/dgunning/edgartools.svg) - SEC EDGAR 提出書類（10-K／10-Q／8-K、XBRL 財務データ、Form 4、13F など）を読み込み・分析する Python ライブラリ（MIT）。
-- [Earnings Call Transcript Scraper (Apify)（英語）](https://apify.com/johnvc/earnings-call-transcript-api) - 話者別の決算説明会の書き起こしと、解析済みのSEC 8-K提出書類をJSONで返すAPI／MCPツール（レコード単位の従量課金）。
+- [Earnings Call Transcript Scraper (Apify)（英語）](https://apify.com/johnvc/earnings-call-transcript-api) ![](https://shvyac.github.io/b/new.svg) - 話者別の決算説明会の書き起こしと、解析済みのSEC 8-K提出書類をJSONで返すAPI／MCPツール（レコード単位の従量課金）。
 - [Chief Index（英語）](https://chiefindex.com) ![](https://shvyac.github.io/b/amosWeiskopf/chiefindex-ceo-benchmarks.svg) - 9,097社の上場企業について、Form 8-KのCEO交代、Form 4のインサイダー取引、13Fの著名投資家の保有状況を収録したオープンなSEC EDGARデータベース。[CC BY 4.0のCEOベンチマークCSV](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)も提供。
 - [DisconfirmAI（英語）](https://disconfirmai.com/en) - 投資仮説を立てる前に、開示書類や一次資料から反証を探すAI投資調査・読解プラットフォーム。Reading、Research、Radar、バリュエーションツールを提供。
 - [EDINET](https://disclosure2.edinet-fsa.go.jp/) - 金融庁の電子開示システム（有価証券報告書など）。
@@ -171,7 +172,7 @@
 
 - [Machine Learning for Trading（英語）](https://github.com/stefan-jansen/machine-learning-for-trading) ![](https://shvyac.github.io/b/stefan-jansen/machine-learning-for-trading.svg) - Jansen 著 ML for Trading のコード／ノートブック（第3版：データ取得から実運用まで）。（[ml4trading.io](https://ml4trading.io)）
 - [Quantopian Lectures（アーカイブ）（英語）](https://github.com/quantopian/research_public) ![](https://shvyac.github.io/b/quantopian/research_public.svg) - ファクターやパイプラインの古典的な講義ノート。
-- [J.P. Morgan Python Training（英語）](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - J.P. Morgan のビジネスアナリスト・トレーダー向けに作られた、Python による数値計算とデータ可視化の入門ノートブック。
+- [J.P. Morgan Python Training（英語）](https://github.com/jpmorganchase/python-training) ![](https://shvyac.github.io/b/jpmorganchase/python-training.svg) - J.P. Morgan のビジネスアナリスト・トレーダー向けに作られた、Python による数値計算とデータ可視化の入門ノートブック。
 - [Awesome LLM Quantitative Trading Papers（英語）](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ![](https://shvyac.github.io/b/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers.svg) - LLM ベース定量取引の論文集。
 - [SSRN（英語）](https://papers.ssrn.com/) - ファイナンス・経済学のワーキングペーパー。
 
